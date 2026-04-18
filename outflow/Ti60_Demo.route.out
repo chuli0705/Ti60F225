@@ -1,0 +1,921 @@
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:14] No valid object(s) found for 'dsi_refclk_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:14] No valid pin(s) found for clock
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:14] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:24] No valid object(s) found for 'clk_pixel_2x'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:24] No valid pin(s) found for clock
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:24] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:29] No valid object(s) found for 'clk_54m'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:29] No valid pin(s) found for clock
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:29] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:35] set_clock_groups: Defaulting to -exclusive since none of the required option was specified
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:78] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:78] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:79] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:79] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:80] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:80] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:81] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:81] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:82] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:82] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:83] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:83] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:84] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:84] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:85] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:85] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:86] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:86] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:87] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:87] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:88] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:88] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:89] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:89] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:90] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:90] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:91] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:91] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:92] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:92] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:93] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:93] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:94] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:94] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:95] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:95] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:96] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:96] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:97] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:97] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:341] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:341] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:342] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:342] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:347] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:347] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:348] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:348] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:576] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:576] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:577] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:577] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:578] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:578] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:579] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:579] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:580] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:580] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:581] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:581] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:582] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:582] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:583] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:583] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:584] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:584] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:585] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:585] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:586] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:586] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:587] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:587] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:588] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:588] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:589] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:589] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:590] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:590] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:591] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:591] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:592] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:592] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:593] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:593] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:594] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:594] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:595] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:595] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:596] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:596] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:597] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:597] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:598] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:598] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:599] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:599] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:600] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:600] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:601] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:601] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:602] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:602] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:603] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:603] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:604] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:604] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:605] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:605] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:606] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:606] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:607] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:607] Unable to run 'set_input_delay' constraint due to warnings found
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Router Setup
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : [Setup Parallel Routing Scheduler]
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Route Circuit with 32 threads
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Beneficial skew enabled! Optimizing clock skews ... 
+INFO     : Non-legalized beneficial skew improved geomean CPD by 1.32% (from 4179ps to 4124ps)
+INFO     : CSS improved CPD of clock tdqss_clk by 0.00% (from 2376ps to 2376ps)
+INFO     : CSS improved CPD of clock core_clk by 0.00% (from 4540ps to 4540ps)
+INFO     : CSS improved CPD of clock tac_clk by 0.00% (from 2055ps to 2055ps)
+INFO     : CSS improved CPD of clock twd_clk by 0.00% (from 2241ps to 2241ps)
+INFO     : CSS improved CPD of clock clk_sys by 2.36% (from 29611ps to 28912ps)
+INFO     : CSS improved CPD of clock clk_pixel by 0.00% (from 4915ps to 4915ps)
+INFO     : CSS improved CPD of clock csi_rxc_i by 0.00% (from 3080ps to 3080ps)
+INFO     : Discretized beneficial skew improved geomean CPD by 0.34% (from 4179ps to 4165ps in 9 iterations and 0.4 sec)
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Overridding delay budgets for 545 synchronizer-related pins
+
+INFO     : Iter  1: overlap=31550   heapops=3449808    (0%) cpd=28912 frr=1.00  msec=1327
+INFO     : [Setup Delay Budgets | 384.0 ms]
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Hold Fixing
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Total min wire delay:   5901727
+INFO     : Hold fix wire delay:        414
+INFO     : Hold fix delay ratio:     0.01%
+INFO     : Pins requiring hold fix:  0.02%
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Iter  2: overlap=15469   heapops=2689008    (31%) cpd=28934 frr=1.00  msec=365
+INFO     : Iter  3: overlap=10350   heapops=2181611    (45%) cpd=28935 frr=1.00  msec=320
+INFO     : Iter  4: overlap=7374    heapops=1834676    (49%) cpd=28938 frr=1.00  msec=306
+INFO     : Iter  5: overlap=5016    heapops=1415445    (62%) cpd=28945 frr=1.00  msec=259
+INFO     : Iter  6: overlap=3335    heapops=1085188    (68%) cpd=28944 frr=1.00  msec=230
+INFO     : Iter  7: overlap=2393    heapops=738399     (73%) cpd=28945 frr=1.00  msec=188
+INFO     : Iter  8: overlap=1876    heapops=542926     (76%) cpd=28950 frr=1.00  msec=155
+INFO     : Iter  9: overlap=1610    heapops=426790     (78%) cpd=28948 frr=1.00  msec=137
+INFO     : Iter 10: overlap=1400    heapops=377433     (79%) cpd=28945 frr=1.00  msec=123
+INFO     : Iter 11: overlap=1177    heapops=369645     (79%) cpd=28919 frr=1.00  msec=123
+INFO     : Iter 12: overlap=1068    heapops=357872     (79%) cpd=28933 frr=1.00  msec=122
+INFO     : Iter 13: overlap=927     heapops=366769     (79%) cpd=28945 frr=1.00  msec=124
+INFO     : Iter 14: overlap=824     heapops=342739     (79%) cpd=28958 frr=1.00  msec=118
+INFO     : Iter 15: overlap=749     heapops=342168     (79%) cpd=28945 frr=1.00  msec=118
+INFO     : Iter 16: overlap=628     heapops=327075     (80%) cpd=28970 frr=1.00  msec=117
+INFO     : Iter 17: overlap=552     heapops=423685     (80%) cpd=29068 frr=1.01  msec=149
+INFO     : Iter 18: overlap=492     heapops=346297     (80%) cpd=29215 frr=1.01  msec=126
+INFO     : Iter 19: overlap=435     heapops=436822     (80%) cpd=29222 frr=1.01  msec=165
+INFO     : Iter 20: overlap=335     heapops=409750     (80%) cpd=29259 frr=1.01  msec=163
+INFO     : Iter 21: overlap=293     heapops=390507     (80%) cpd=29391 frr=1.02  msec=156
+INFO     : Iter 22: overlap=230     heapops=605833     (80%) cpd=29454 frr=1.02  msec=300
+INFO     : Iter 23: overlap=203     heapops=392633     (80%) cpd=29473 frr=1.02  msec=165
+INFO     : [Rebuild Parallel Routing Scheduler]
+INFO     : Iter 24: overlap=178     heapops=362927     (80%) cpd=29628 frr=1.02  msec=190
+INFO     : Iter 25: overlap=145     heapops=287468     (80%) cpd=29731 frr=1.03  msec=119
+INFO     : Iter 26: overlap=113     heapops=274599     (80%) cpd=29885 frr=1.03  msec=114
+INFO     : Iter 27: overlap=92      heapops=278938     (80%) cpd=30161 frr=1.04  msec=114
+INFO     : Iter 28: overlap=77      heapops=274609     (80%) cpd=30112 frr=1.04  msec=111
+INFO     : Iter 29: overlap=45      heapops=259653     (80%) cpd=30295 frr=1.05  msec=110
+INFO     : Iter 30: overlap=37      heapops=261835     (80%) cpd=30282 frr=1.05  msec=110
+INFO     : Iter 31: overlap=26      heapops=261232     (80%) cpd=30447 frr=1.05  msec=112
+INFO     : Iter 32: overlap=19      heapops=259184     (80%) cpd=30427 frr=1.05  msec=112
+INFO     : Iter 33: overlap=7       heapops=265763     (80%) cpd=30531 frr=1.06  msec=112
+INFO     : Iter 34: overlap=7       heapops=255322     (80%) cpd=30636 frr=1.06  msec=108
+INFO     : Iter 35: overlap=2       heapops=255010     (80%) cpd=30637 frr=1.06  msec=110
+INFO     : Iter 36: overlap=1       heapops=253565     (80%) cpd=30588 frr=1.06  msec=108
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Beneficial skew enabled! Optimizing clock skews ... 
+INFO     : Non-legalized beneficial skew improved geomean CPD by 0.00% (from 4475ps to 4475ps)
+INFO     : CSS improved CPD of clock tdqss_clk by 0.00% (from 2327ps to 2327ps)
+INFO     : CSS improved CPD of clock core_clk by 0.00% (from 4567ps to 4567ps)
+INFO     : CSS improved CPD of clock tac_clk by 0.00% (from 2087ps to 2087ps)
+INFO     : CSS improved CPD of clock twd_clk by 2.20% (from 2277ps to 2227ps)
+INFO     : CSS improved CPD of clock clk_sys by 0.00% (from 30634ps to 30634ps)
+INFO     : CSS improved CPD of clock clk_pixel by 0.00% (from 5893ps to 5893ps)
+INFO     : CSS improved CPD of clock csi_rxc_i by 0.51% (from 3947ps to 3927ps)
+INFO     : Discretized beneficial skew improved geomean CPD by 0.38% (from 4475ps to 4458ps in 1 iterations and 0.4 sec)
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Iter 37: overlap=0       heapops=253326     (80%) cpd=30634 frr=1.06  msec=490
+INFO     : Iter 38: overlap=4       heapops=271750     (80%) cpd=30524 frr=1.06  msec=116
+INFO     : Iter 39: overlap=1       heapops=254952     (80%) cpd=30647 frr=1.06  msec=114
+INFO     : Iter 40: overlap=1       heapops=254060     (80%) cpd=30751 frr=1.06  msec=108
+INFO     : Iter 41: overlap=0       heapops=253787     (80%) cpd=30751 frr=1.06  msec=110
+INFO     : Routing trace digest: 3831573019261124177
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Routing Result
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Routing Succeeded in 8.45 seconds taking 41 iterations! 
+INFO     : 
+INFO     : First iteration critical path delay = 28.912 ns 
+INFO     : Last iteration critical path delay  = 30.634 ns (ratio = 1.06)
+INFO     : Max Routing Heap Size = 68,297
+INFO     : Routing trace written to file 'F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow/Ti60_Demo.troutingtraces' 
+INFO     : ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+INFO     : Routing took 14.2285 seconds.
+INFO     : 	Routing took 58.375 seconds (approximately) in total CPU time.
+INFO     : Routing virtual memory usage: begin = 231.488 MB, end = 346.46 MB, delta = 114.972 MB
+INFO     : 	Routing peak virtual memory usage = 494.276 MB
+INFO     : Routing resident set memory usage: begin = 244.152 MB, end = 358.684 MB, delta = 114.532 MB
+INFO     : 	Routing peak resident set memory usage = 497.644 MB
+           ***** Beginning stage final timing analysis ... *****
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:14] No valid object(s) found for 'dsi_refclk_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:14] No valid pin(s) found for clock
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:14] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:24] No valid object(s) found for 'clk_pixel_2x'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:24] No valid pin(s) found for clock
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:24] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:29] No valid object(s) found for 'clk_54m'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:29] No valid pin(s) found for clock
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:29] Unable to run 'create_clock' constraint due to warnings found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:35] set_clock_groups: Defaulting to -exclusive since none of the required option was specified
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:78] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:78] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[0]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:79] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:79] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:80] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:80] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[1]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:81] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:81] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:82] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:82] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[2]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:83] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:83] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:84] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:84] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[3]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:85] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:85] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:86] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:86] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[4]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:87] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:87] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:88] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:88] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[5]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:89] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:89] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:90] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:90] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[6]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:91] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:91] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:92] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:92] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_data[7]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:93] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:93] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:94] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:94] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_href'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:95] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:95] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:96] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:96] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'cmos_vsync'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:97] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:97] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:341] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:341] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[0]'
+WARNING  : No ports matched 'i_dqs_n_hi[0]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:342] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:342] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:347] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:347] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'i_dqs_n_lo[1]'
+WARNING  : No ports matched 'i_dqs_n_hi[1]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:348] set_input_delay: No valid input port(s) found
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:348] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:576] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:576] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:577] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:577] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:578] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:578] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:579] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:579] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:580] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:580] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : No ports matched 'csi_rxd0_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:581] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:581] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:582] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:582] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~278'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:583] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:583] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:584] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:584] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:585] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:585] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:586] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:586] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:587] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:587] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:588] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:588] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:589] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:589] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:590] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:590] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~294'
+WARNING  : No ports matched 'csi_rxd1_hs_i[*]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:591] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:591] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:592] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:592] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:593] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:593] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:594] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:594] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:595] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:595] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:596] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:596] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:597] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:597] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:598] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:598] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~245'
+WARNING  : No ports matched 'csi_rxd2_hs_i[*]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:599] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:599] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:600] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:600] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_rd_o'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:601] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:601] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:602] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:602] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:603] set_output_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:603] Unable to run 'set_output_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:604] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:604] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_fifo_empty_i'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:605] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:605] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:606] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:606] Unable to run 'set_input_delay' constraint due to warnings found
+WARNING  : No ports matched 'csi_rxc_i~CLKOUT~218~255'
+WARNING  : No ports matched 'csi_rxd3_hs_i[*]'
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:607] set_input_delay: No valid output port found for -reference_pin
+WARNING  : [SDC F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/Ti60_Demo.pt.sdc:607] Unable to run 'set_input_delay' constraint due to warnings found
+Maximum possible analyzed clocks frequency
+ Clock Name  Period (ns)  Frequency (MHz)     Edge
+ tdqss_clk       2.437       410.341         (R-R)
+ core_clk        4.677       213.812         (R-R)
+ tac_clk         2.197       455.166         (R-R)
+ twd_clk         2.337       427.899         (R-R)
+ clk_sys        30.744        32.527         (R-R)
+ clk_pixel       6.003       166.583         (R-R)
+ csi_rxc_i       4.037       247.709         (R-R)
+
+Geomean max period: 4.600
+
+Setup (Max) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+   tdqss_clk        tdqss_clk           2.604            0.167           (R-R)
+   tdqss_clk        core_clk            2.604            2.120           (R-R)
+   core_clk         tdqss_clk           2.604            1.088           (R-R)
+   core_clk         core_clk            5.208            0.531           (R-R)
+   core_clk         tac_clk             2.604            2.250           (R-R)
+   core_clk         twd_clk             0.541            0.319           (R-R)
+   tac_clk          core_clk            2.604            2.109           (R-R)
+   tac_clk          tac_clk             2.604            0.407           (R-R)
+   twd_clk          twd_clk             2.604            0.267           (R-R)
+   clk_sys          clk_sys            10.417          -20.327           (R-R)
+   clk_pixel        clk_pixel          13.441            7.438           (R-R)
+   csi_rxc_i        csi_rxc_i           6.000            1.963           (R-R)
+
+Hold (Min) Clock Relationship
+  Launch Clock    Capture Clock   Constraint (ns)     Slack (ns)          Edge
+   tdqss_clk        tdqss_clk           0.000           0.098            (R-R)
+   tdqss_clk        core_clk            0.000           0.150            (R-R)
+   core_clk         tdqss_clk           0.000           0.076            (R-R)
+   core_clk         core_clk            0.000           0.026            (R-R)
+   core_clk         tac_clk             0.000           0.067            (R-R)
+   core_clk         twd_clk            -1.883           2.016            (R-R)
+   tac_clk          core_clk            0.000           0.159            (R-R)
+   tac_clk          tac_clk             0.000           0.066            (R-R)
+   twd_clk          twd_clk             0.000           0.060            (R-R)
+   clk_sys          clk_sys             0.000           0.026            (R-R)
+   clk_pixel        clk_pixel           0.000           0.089            (R-R)
+   csi_rxc_i        csi_rxc_i           0.000           0.026            (R-R)
+
+WARNING  : Clock domain between clk_sys (rising) and clk_sys (rising) may not meet (slack: -20.327 ns) the setup (max) timing requirement
+INFO     : Write Timing Report to "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow\Ti60_Demo.timing.rpt" ...
+INFO     : final timing analysis took 11.8233 seconds.
+INFO     : 	final timing analysis took 13.3906 seconds (approximately) in total CPU time.
+INFO     : final timing analysis virtual memory usage: begin = 394.244 MB, end = 467.132 MB, delta = 72.888 MB
+INFO     : 	final timing analysis peak virtual memory usage = 494.276 MB
+INFO     : final timing analysis resident set memory usage: begin = 406.348 MB, end = 474.852 MB, delta = 68.504 MB
+INFO     : 	final timing analysis peak resident set memory usage = 497.644 MB
+           ***** Ending stage final timing analysis *****
+           
+           ***** Beginning stage netlist pre-processing ... *****
+INFO     : Successfully Read in Verific binary Netlist dump file "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow/Ti60_Demo.vdb".
+INFO     : ***** Beginning VDB Netlist Checker ... *****
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(11): Input/inout port clk_24m is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(12): Input/inout port clk_25m is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(21): Input/inout port clk_pixel_2x is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(22): Input/inout port clk_pixel_10x is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(30): Input/inout port dsi_refclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(31): Input/inout port dsi_byteclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(32): Input/inout port dsi_serclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(33): Input/inout port dsi_txcclk_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(60): Input/inout port clk_lvds_1x is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(61): Input/inout port clk_lvds_7x is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(62): Input/inout port clk_27m is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(63): Input/inout port clk_54m is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(97): Input/inout port i_dqs_n_hi[1] is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(98): Input/inout port i_dqs_n_lo[1] is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(121): Input/inout port csi_ctl0_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(125): Input/inout port csi_ctl1_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(129): Input/inout port csi_scl_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(156): Input/inout port csi_rxd1_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(157): Input/inout port csi_rxd1_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(158): Input/inout port csi_rxd1_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(165): Input/inout port csi_rxd2_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(166): Input/inout port csi_rxd2_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(167): Input/inout port csi_rxd2_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(174): Input/inout port csi_rxd3_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(175): Input/inout port csi_rxd3_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(176): Input/inout port csi_rxd3_hs_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(235): Input/inout port dsi_txd0_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(236): Input/inout port dsi_txd0_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(237): Input/inout port dsi_txd1_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(238): Input/inout port dsi_txd1_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(239): Input/inout port dsi_txd2_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(240): Input/inout port dsi_txd2_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(241): Input/inout port dsi_txd3_lp_p_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(242): Input/inout port dsi_txd3_lp_n_i is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(257): Input/inout port cmos_sdat_IN is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(262): Input/inout port cmos_pclk is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(263): Input/inout port cmos_vsync is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(264): Input/inout port cmos_href is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(265): Input/inout port cmos_data[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(266): Input/inout port cmos_ctl1 is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(344): Input/inout port lcd_b7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(345): Input/inout port lcd_g7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v(346): Input/inout port lcd_r7_0_i[7] is unconnected and will be removed. [VDB-8003]
+WARNING  : CE port of EFX_DSP48 instance u_awb_core/mult_171 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_6 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_awb_core/mult_173 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_awb_core/mult_175 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_saturation_adjust/mult_6 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_saturation_adjust/mult_7 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_saturation_adjust/mult_9 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_saturation_adjust/mult_24 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_saturation_adjust/mult_25 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP48 instance u_saturation_adjust/mult_26 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_4 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_7 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_8 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_9 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_10 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_11 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_13 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_14 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_15 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_17 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_18 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_19 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_20 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_21 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_22 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_r_filter/mult_24 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_4 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_6 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_7 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_8 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_9 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_10 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_11 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_13 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_14 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_15 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_17 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_18 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_19 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_20 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_21 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_22 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_g_filter/mult_24 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_4 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_6 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_7 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_8 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_9 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_10 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_11 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_13 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_14 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_15 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_17 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_18 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_19 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_20 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_21 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_22 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_gaussian_filter/u_b_filter/mult_24 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_grayscale/mult_3 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_grayscale/mult_4 is permanently disabled [VDB-8002]
+WARNING  : CE port of EFX_DSP24 instance u_grayscale/mult_6 is permanently disabled [VDB-8002]
+WARNING  : Found 157 warnings in the post-synthesis netlist.
+INFO     : VDB Netlist Checker took 0.0261258 seconds.
+INFO     : 	VDB Netlist Checker took 0.046875 seconds (approximately) in total CPU time.
+INFO     : VDB Netlist Checker virtual memory usage: begin = 413.74 MB, end = 413.844 MB, delta = 0.104 MB
+INFO     : 	VDB Netlist Checker peak virtual memory usage = 494.276 MB
+INFO     : VDB Netlist Checker resident set memory usage: begin = 428.02 MB, end = 428.124 MB, delta = 0.104 MB
+INFO     : 	VDB Netlist Checker peak resident set memory usage = 497.644 MB
+INFO     : ***** Ending VDB Netlist Checker ... *****
+INFO     : Reading core interface constraints file "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow/Ti60_Demo.interface.csv"
+INFO     : Net clk_lvds_1x promoted to global due to interface constraints.
+INFO     : Net cmos_pclk promoted to global due to interface constraints.
+INFO     : Net clk_pixel_10x promoted to global due to interface constraints.
+INFO     : Net clk_lvds_7x promoted to global due to interface constraints.
+INFO     : Net clk_27m promoted to global due to interface constraints.
+INFO     : Net dsi_serclk_i promoted to global due to interface constraints.
+INFO     : Net dsi_byteclk_i promoted to global due to interface constraints.
+INFO     : Net dsi_txcclk_i promoted to global due to interface constraints.
+INFO     : Found 0 constant generator nets.
+INFO     : Pass 0: Swept away 0 nets with no fanout.
+INFO     : logical_block #0(clk_24m) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #1(clk_25m) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #5(clk_pixel_2x) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #9(dsi_refclk_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #33(clk_54m) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #149(i_dqs_n_hi[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #150(i_dqs_n_hi[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #151(i_dqs_n_lo[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #152(i_dqs_n_lo[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #171(csi_ctl0_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #174(csi_ctl1_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #177(csi_scl_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #202(csi_rxd1_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #203(csi_rxd1_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #204(csi_rxd1_hs_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #205(csi_rxd1_hs_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #206(csi_rxd1_hs_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #207(csi_rxd1_hs_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #208(csi_rxd1_hs_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #209(csi_rxd1_hs_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #210(csi_rxd1_hs_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #211(csi_rxd1_hs_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #215(csi_rxd2_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #216(csi_rxd2_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #217(csi_rxd2_hs_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #218(csi_rxd2_hs_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #219(csi_rxd2_hs_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #220(csi_rxd2_hs_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #221(csi_rxd2_hs_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #222(csi_rxd2_hs_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #223(csi_rxd2_hs_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #224(csi_rxd2_hs_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #228(csi_rxd3_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #229(csi_rxd3_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #230(csi_rxd3_hs_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #231(csi_rxd3_hs_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #232(csi_rxd3_hs_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #233(csi_rxd3_hs_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #234(csi_rxd3_hs_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #235(csi_rxd3_hs_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #236(csi_rxd3_hs_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #237(csi_rxd3_hs_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #310(dsi_txd0_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #311(dsi_txd0_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #312(dsi_txd1_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #313(dsi_txd1_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #314(dsi_txd2_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #315(dsi_txd2_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #316(dsi_txd3_lp_p_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #317(dsi_txd3_lp_n_i) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #327(cmos_sdat_IN) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #331(cmos_vsync) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #332(cmos_href) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #333(cmos_data[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #334(cmos_data[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #335(cmos_data[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #336(cmos_data[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #337(cmos_data[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #338(cmos_data[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #339(cmos_data[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #340(cmos_data[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #341(cmos_ctl1) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #489(lcd_b7_0_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #490(lcd_b7_0_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #491(lcd_b7_0_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #492(lcd_b7_0_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #493(lcd_b7_0_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #494(lcd_b7_0_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #495(lcd_b7_0_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #496(lcd_b7_0_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #497(lcd_g7_0_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #498(lcd_g7_0_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #499(lcd_g7_0_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #500(lcd_g7_0_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #501(lcd_g7_0_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #502(lcd_g7_0_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #503(lcd_g7_0_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #504(lcd_g7_0_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #505(lcd_r7_0_i[7]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #506(lcd_r7_0_i[6]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #507(lcd_r7_0_i[5]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #508(lcd_r7_0_i[4]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #509(lcd_r7_0_i[3]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #510(lcd_r7_0_i[2]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #511(lcd_r7_0_i[1]) has no fanout.
+INFO     : Removing input.
+INFO     : logical_block #512(lcd_r7_0_i[0]) has no fanout.
+INFO     : Removing input.
+INFO     : Pass 0: Swept away 86 blocks with no fanout.
+INFO     : Pass 1: Swept away 0 nets with no fanout.
+INFO     : Pass 1: Swept away 0 blocks with no fanout.
+INFO     : Swept away 0 nets and 86 blocks in total.
+INFO     : Removed 0 LUT buffers
+INFO     : Sweept away 86 nodes
+INFO     : Successfully created VPR logical netlist from Verific binary DataBase file "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow/Ti60_Demo.vdb".
+INFO     : Netlist pre-processing took 0.222001 seconds.
+INFO     : 	Netlist pre-processing took 0.203125 seconds (approximately) in total CPU time.
+INFO     : Netlist pre-processing virtual memory usage: begin = 385.108 MB, end = 431.068 MB, delta = 45.96 MB
+INFO     : 	Netlist pre-processing peak virtual memory usage = 494.276 MB
+INFO     : Netlist pre-processing resident set memory usage: begin = 399.6 MB, end = 444.776 MB, delta = 45.176 MB
+INFO     : 	Netlist pre-processing peak resident set memory usage = 497.644 MB
+           ***** Ending stage netlist pre-processing *****
+           
+           ***** Beginning stage packed netlist loading ... *****
+INFO     : Load Global Network took 0.408943 seconds.
+INFO     : 	Load Global Network took 0.1875 seconds (approximately) in total CPU time.
+INFO     : Load Global Network virtual memory usage: begin = 431.068 MB, end = 433.34 MB, delta = 2.272 MB
+INFO     : 	Load Global Network peak virtual memory usage = 494.276 MB
+INFO     : Load Global Network resident set memory usage: begin = 444.78 MB, end = 447.312 MB, delta = 2.532 MB
+INFO     : 	Load Global Network peak resident set memory usage = 497.644 MB
+INFO     : Reading F:/Efinity2025/arch/.\rr_pb_hier_mapping.xml
+INFO     : Read proto netlist file F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/work_pnr\Ti60_Demo.net_proto
+INFO     : Read proto netlist for file "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/work_pnr\Ti60_Demo.net_proto" took 0.015 seconds
+INFO     : Setup net and block data structure took 0.141 seconds
+INFO     : Reading core interface constraints file "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow/Ti60_Demo.interface.csv"
+INFO     : Packed netlist loading took 0.751981 seconds.
+INFO     : 	Packed netlist loading took 0.484375 seconds (approximately) in total CPU time.
+INFO     : Packed netlist loading virtual memory usage: begin = 431.068 MB, end = 460.204 MB, delta = 29.136 MB
+INFO     : 	Packed netlist loading peak virtual memory usage = 494.276 MB
+INFO     : Packed netlist loading resident set memory usage: begin = 444.776 MB, end = 471.756 MB, delta = 26.98 MB
+INFO     : 	Packed netlist loading peak resident set memory usage = 497.644 MB
+           ***** Ending stage packed netlist loading *****
+           
+INFO     : Run checks after load placement.
+INFO     : Reading core interface constraints file "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow/Ti60_Demo.interface.csv"
+WARNING  : Clock net led_o[5] should not drive a normal pad, led_o[5]. Clock should only drive clkout pads defined in Interface Designer.
+INFO     : Successfully loaded placement data from "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow/Ti60_Demo.place".
+           ***** Beginning stage bitstream generation ... *****
+INFO     : Reading core interface constraints file "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow/Ti60_Demo.interface.csv"
+INFO     : Successfully read core interface constraints file "F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/outflow/Ti60_Demo.interface.csv"
+INFO     : Finished writing bitstream file F:/Efinity2025/project/Ti60_A2020_HDMI_Display_30FPS_TEST/Ti60F225/work_pnr\Ti60_Demo.lbf.
+INFO     : Bitstream generation took 2.03992 seconds.
+INFO     : 	Bitstream generation took 2 seconds (approximately) in total CPU time.
+INFO     : Bitstream generation virtual memory usage: begin = 425.644 MB, end = 528.876 MB, delta = 103.232 MB
+INFO     : 	Bitstream generation peak virtual memory usage = 528.876 MB
+INFO     : Bitstream generation resident set memory usage: begin = 437.388 MB, end = 541.84 MB, delta = 104.452 MB
+INFO     : 	Bitstream generation peak resident set memory usage = 541.84 MB
+           ***** Ending stage bitstream generation *****
+           
+INFO     : The entire flow of EFX_PNR took 64.227 seconds.
+INFO     : 	The entire flow of EFX_PNR took 173.875 seconds (approximately) in total CPU time.
+INFO     : The entire flow of EFX_PNR virtual memory usage: begin = 19.864 MB, end = 528.876 MB, delta = 509.012 MB
+INFO     : 	The entire flow of EFX_PNR peak virtual memory usage = 528.876 MB
+INFO     : The entire flow of EFX_PNR resident set memory usage: begin = 21.328 MB, end = 541.864 MB, delta = 520.536 MB
+INFO     : 	The entire flow of EFX_PNR peak resident set memory usage = 541.864 MB

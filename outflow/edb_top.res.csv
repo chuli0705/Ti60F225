@@ -1,0 +1,21 @@
+sep=\t
+Module Resource Usage Distribution Estimates
+Generated at: Oct 03, 2025 16:13:27
+
+Note: some resources maybe grouped under different hierarchy due to optimization and LUT mapping
+
+Module	         FFs	        SRLs	        ADDs	        LUTs	    COMB4s	      RAMs	 DSP/MULTs
+edb_top:edb_top                                             	     668(0)	      25(0)	     156(0)	     993(0)	     0(0)	     6(0)	     0(0)	
+ +la0:edb_la_top(NUM_PROBES=5,DATA_DEPTH=2048,INPUT_PIPE_STAGES=1,UUID=128'b11010100001100001000110100111100011111100110110001001000000111011010100011100111000010000100111010110001011101110000101010110101,PROBE3_WIDTH=11,PROBE4_WIDTH=11,PROBE0_TYPE=1,PROBE1_TYPE=1,PROBE2_TYPE=1,PROBE3_TYPE=2,PROBE4_TYPE=2)	   581(322)	      25(0)	    156(41)	   976(599)	     0(0)	     6(0)	     0(0)	
+  +axi_crc_i:edb_adbg_crc32                                 	     32(32)	       0(0)	       0(0)	     57(57)	     0(0)	     0(0)	     0(0)	
+  +GEN_PROBE[0].genblk7.genblk3.trigger_cu:compare_unit(WIDTH=11'b01,PIPE=1)	       7(7)	       0(0)	       0(0)	       9(9)	     0(0)	     0(0)	     0(0)	
+  +GEN_PROBE[1].genblk7.genblk3.trigger_cu:compare_unit(WIDTH=11'b01,PIPE=1)	       7(7)	       0(0)	       0(0)	       8(8)	     0(0)	     0(0)	     0(0)	
+  +GEN_PROBE[2].genblk7.genblk3.trigger_cu:compare_unit(WIDTH=11'b01,PIPE=1)	       8(8)	       0(0)	       0(0)	       9(9)	     0(0)	     0(0)	     0(0)	
+  +trigger_tu:trigger_unit(WIDTH=32'b011,PIPE=1)            	       1(1)	       0(0)	       0(0)	       1(1)	     0(0)	     0(0)	     0(0)	
+  +trigger_skipper_n:trigger_skipper                        	     65(65)	       0(0)	     63(63)	     92(92)	     0(0)	     0(0)	     0(0)	
+  +la_biu_inst:la_biu(CAPTURE_WIDTH=32'b011001,DATA_DEPTH=2048)	    139(57)	      25(0)	      52(0)	    201(93)	     0(0)	     6(0)	     0(0)	
+   +fifo_with_read_inst:fifo_with_read(DATA_WIDTH=32'b011010,ADDR_WIDTH=11)	     82(60)	     25(25)	     52(52)	    108(79)	     0(0)	     6(0)	     0(0)	
+    +transcode_write_addr:fifo_address_trancode_unit(TOTAL_ADDR_WIDTH=11,CELL_ADDR_WIDTH=12)	     11(11)	       0(0)	       0(0)	     18(18)	     0(0)	     0(0)	     0(0)	
+    +transcode_read_addr:fifo_address_trancode_unit(TOTAL_ADDR_WIDTH=11,CELL_ADDR_WIDTH=12)	     11(11)	       0(0)	       0(0)	     11(11)	     0(0)	     0(0)	     0(0)	
+    +simple_dual_port_ram_inst:edb_simple_dual_port_ram(DATA_WIDTH=32'b011010,ADDR_WIDTH=11,RAM_INIT_FILE="")	       0(0)	       0(0)	       0(0)	       0(0)	     0(0)	     6(6)	     0(0)	
+ +debug_hub_inst:debug_hub                                  	     87(87)	       0(0)	       0(0)	     17(17)	     0(0)	     0(0)	     0(0)	

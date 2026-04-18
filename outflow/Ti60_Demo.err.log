@@ -1,0 +1,1797 @@
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jun 24, 2023 14:48:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2023 10:00:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 19, 2023 10:09:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Sep 20, 2023 14:40:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 14:52:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 15:52:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:01:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:06:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:12:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:19:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:32:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:35:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:47:42
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:48:08
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 16:54:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 17:02:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 17:10:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 17:16:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 17:24:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 17:33:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 20, 2025 18:02:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:00:59
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'delay_reg' (VERI-1063) (D:\FPGA_learning\Efinity_Project\Ti60F225_AD2020\Ti60F225_AD2020_1280x720@30_HDMI_BasicISP\example_top.v:1045)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:02:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:05:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:12:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:17:29
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'R0_FIFO_32' (VERI-1063) (D:\FPGA_learning\Efinity_Project\Ti60F225_AD2020\Ti60F225_AD2020_1280x720@30_HDMI_BasicISP\src\axi\axi4_ctrl.v:445)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:17:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:23:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:28:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:28:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:34:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:40:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:43:56
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'bad_dot_improve' (VERI-1063) (D:\FPGA_learning\Efinity_Project\Ti60F225_AD2020\Ti60F225_AD2020_1280x720@30_HDMI_BasicISP\example_top.v:1078)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:44:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:53:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 10:56:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:02:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:04:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:18:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:25:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:28:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:38:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:45:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Mar 25, 2025 11:52:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 12, 2025 09:26:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 12, 2025 09:26:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 12, 2025 09:28:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 12, 2025 10:57:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 12, 2025 11:12:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// May 12, 2025 11:17:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 10:29:14
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 10:34:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 10:39:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 10:39:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 10:58:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:06:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:14:01
+///////////////////////////////////
+
+[EFX-0202 ERROR] Net 'w_csi_rx_clk' has multiple drivers. (D:\temp_colorbar\Ti60F225_AD2020_HDMI_Display\example_top.v:673)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:15:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:22:12
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] overwriting previous definition of module 'Row_Line_Counter' (VERI-1206) (D:\temp_colorbar\Ti60F225_AD2020_HDMI_Display\Row_Line_Counter.v:84)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:22:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:43:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:51:22
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 11:56:33
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 12:00:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 12:02:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 12:05:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 12:08:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Jul 22, 2025 18:02:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 02, 2025 20:11:14
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 02, 2025 20:12:18
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'wire' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1078)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'wire' used in incorrect context (VERI-2344) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1078)
+[EFX-0010 VERI-ERROR] 'pixel_count' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1071)
+[EFX-0010 VERI-ERROR] 'pixel_count' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1072)
+[EFX-0010 VERI-ERROR] 'pixel_count' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1073)
+[EFX-0010 VERI-ERROR] 'pixel_count' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1074)
+[EFX-0010 VERI-ERROR] 'avg_gray' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1078)
+[EFX-0010 VERI-ERROR] 'avg_gray' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1081)
+[EFX-0010 VERI-ERROR] 'avg_gray' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1082)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1464)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 02, 2025 20:13:05
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'wire' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1078)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'wire' used in incorrect context (VERI-2344) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1078)
+[EFX-0010 VERI-ERROR] 'pixel_count' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1071)
+[EFX-0010 VERI-ERROR] 'pixel_count' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1072)
+[EFX-0010 VERI-ERROR] 'pixel_count' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1073)
+[EFX-0010 VERI-ERROR] 'pixel_count' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1074)
+[EFX-0010 VERI-ERROR] 'avg_gray' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1078)
+[EFX-0010 VERI-ERROR] 'avg_gray' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1081)
+[EFX-0010 VERI-ERROR] 'avg_gray' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1082)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1464)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 02, 2025 20:13:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 02, 2025 20:13:36
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near 'wire' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1078)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'wire' used in incorrect context (VERI-2344) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1078)
+[EFX-0010 VERI-ERROR] 'pixel_count' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1071)
+[EFX-0010 VERI-ERROR] 'pixel_count' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1072)
+[EFX-0010 VERI-ERROR] 'pixel_count' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1073)
+[EFX-0010 VERI-ERROR] 'pixel_count' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1074)
+[EFX-0010 VERI-ERROR] 'avg_gray' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1078)
+[EFX-0010 VERI-ERROR] 'avg_gray' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1081)
+[EFX-0010 VERI-ERROR] 'avg_gray' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1082)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1462)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 02, 2025 20:32:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 02, 2025 20:56:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 02, 2025 22:48:22
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_row' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1051)
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_pixel' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1052)
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_row' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1055)
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_pixel' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1056)
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_pixel' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1059)
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_row' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1060)
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_pixel' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1062)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1514)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 02, 2025 22:48:38
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_row' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1051)
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_pixel' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1052)
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_row' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1055)
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_pixel' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1056)
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_pixel' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1059)
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_row' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1060)
+[EFX-0010 VERI-ERROR] procedural assignment to a non-register 'cnt_pixel' is not permitted (VERI-1100) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1062)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1514)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 02, 2025 22:48:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 16:05:34
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] concurrent assignment to a non-net 'cnt_pixel' is not permitted (VERI-1195) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1037)
+[EFX-0010 VERI-ERROR] concurrent assignment to a non-net 'cnt_row' is not permitted (VERI-1195) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1038)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 16:06:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 16:08:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 17:51:30
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AWB_Core.v:281)
+[EFX-0010 VERI-ERROR] module 'AWB_Core' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AWB_Core.v:362)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 17:53:28
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AWB_Core.v:281)
+[EFX-0010 VERI-ERROR] module 'AWB_Core' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AWB_Core.v:362)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 17:55:15
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 17:58:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 18:01:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 18:06:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 18:14:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 18:14:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 18:25:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 18:29:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 19:53:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:00:05
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:17:35
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:19:09
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:19:14
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:31:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:35:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:38:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:43:14
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:46:28
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 20:54:14
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 21:00:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 21:14:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 21:19:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 21:24:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 21:27:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 21:32:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 21:37:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 21:45:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 22:07:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 22:07:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 22:09:03
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 22:10:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 22:25:56
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 22:33:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 22:42:42
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 22:47:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 03, 2025 22:50:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:24:40
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:29:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:30:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:39:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 15:55:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:07:44
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:11:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:16:28
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'vs1' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1317)
+[EFX-0010 VERI-ERROR] 'hf1' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1318)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1488)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:17:22
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:21:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:31:26
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '<=' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AWB_Core.v:144)
+[EFX-0010 VERI-ERROR] 'stats_valid' is not a constant (VERI-1188) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AWB_Core.v:142)
+[EFX-0010 VERI-ERROR] 'good_frame' is not a constant (VERI-1188) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AWB_Core.v:143)
+[EFX-0010 VERI-ERROR] module 'AWB_Core' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AWB_Core.v:403)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:37:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:40:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:44:14
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:48:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 04, 2025 16:52:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 20, 2025 21:29:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 20, 2025 21:29:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 20, 2025 21:53:09
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'led_o[0]' is constantly driven from multiple places (VDB-1000) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:700)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1433)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 20, 2025 21:53:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 21, 2025 11:24:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 21, 2025 20:43:03
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 21, 2025 20:57:51
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 21, 2025 21:20:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 21, 2025 21:27:07
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 21, 2025 21:53:55
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'ae_min' (VERI-1063) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:748)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 21, 2025 21:54:19
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] cannot find port 'frame_start' on this module (VERI-1010) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:738)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 21, 2025 21:55:49
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] module 'ae_min' does not have a parameter named DEADBAND (VERI-1184) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:732)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 21, 2025 21:56:19
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] module 'ae_min' does not have a parameter named DEADBAND (VERI-1184) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:732)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 21, 2025 21:57:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 21, 2025 22:02:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 14:55:31
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:82)
+[EFX-0010 VERI-ERROR] syntax error near 'reg' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:158)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'reg' used in incorrect context (VERI-2344) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:158)
+[EFX-0010 VERI-ERROR] 'cur_mean' is not a task (VERI-1126) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:82)
+[EFX-0010 VERI-ERROR] 'cst_t' is an unknown type (VERI-1556) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:159)
+[EFX-0010 VERI-ERROR] 'C_IDLE' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:163)
+[EFX-0010 VERI-ERROR] 'C_IDLE' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:169)
+[EFX-0010 VERI-ERROR] 'C_IDLE' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:184)
+[EFX-0010 VERI-ERROR] module 'ae_min' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:189)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 14:55:37
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:82)
+[EFX-0010 VERI-ERROR] syntax error near 'reg' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:158)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'reg' used in incorrect context (VERI-2344) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:158)
+[EFX-0010 VERI-ERROR] 'cur_mean' is not a task (VERI-1126) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:82)
+[EFX-0010 VERI-ERROR] 'cst_t' is an unknown type (VERI-1556) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:159)
+[EFX-0010 VERI-ERROR] 'C_IDLE' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:163)
+[EFX-0010 VERI-ERROR] 'C_IDLE' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:169)
+[EFX-0010 VERI-ERROR] 'C_IDLE' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:184)
+[EFX-0010 VERI-ERROR] module 'ae_min' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:189)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 14:58:34
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:78)
+[EFX-0010 VERI-ERROR] syntax error near 'reg' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:155)
+[EFX-0010 VERI-ERROR] Verilog 2000 keyword 'reg' used in incorrect context (VERI-2344) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:155)
+[EFX-0010 VERI-ERROR] 'cur_mean' is not a task (VERI-1126) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:78)
+[EFX-0010 VERI-ERROR] 'cst_t' is an unknown type (VERI-1556) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:156)
+[EFX-0010 VERI-ERROR] 'C_IDLE' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:160)
+[EFX-0010 VERI-ERROR] 'C_IDLE' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:166)
+[EFX-0010 VERI-ERROR] 'C_IDLE' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:181)
+[EFX-0010 VERI-ERROR] module 'ae_min' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:186)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 14:59:59
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:78)
+[EFX-0010 VERI-ERROR] 'cur_mean' is not a task (VERI-1126) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:78)
+[EFX-0010 VERI-ERROR] module 'ae_min' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:183)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 15:02:08
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '[' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:81)
+[EFX-0010 VERI-ERROR] 'cur_mean' is not a task (VERI-1126) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:81)
+[EFX-0010 VERI-ERROR] module 'ae_min' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:186)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 17:21:43
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:151)
+[EFX-0010 VERI-ERROR] declarations are not allowed in an unnamed block (VERI-1380) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:159)
+[EFX-0010 VERI-ERROR] module 'ae_min' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp\AE_core\ae_min.v:259)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 17:24:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 17:29:08
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 17:33:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 17:37:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 17:43:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 17:48:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 19:43:04
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 19:54:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 20:03:01
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 20:06:23
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 20:09:33
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 22, 2025 20:12:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 29, 2025 11:40:05
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 29, 2025 12:49:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 29, 2025 12:55:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 29, 2025 13:08:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 29, 2025 13:25:30
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 29, 2025 13:29:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 29, 2025 19:31:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 29, 2025 19:37:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Oct 29, 2025 19:37:32
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 19:15:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 19:20:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 19:27:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 19:36:45
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 19:41:22
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 19:48:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 20:09:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 22:00:12
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 01, 2025 22:06:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:37:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 15:44:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:11:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:16:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:20:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:25:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 16:28:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:05:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:12:48
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:19:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:19:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 17:24:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:47:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:51:18
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 18:58:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 19:03:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 19:08:37
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 19:13:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 19:18:51
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:22:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:34:57
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:44:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 22:55:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 02, 2025 23:00:05
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 12:26:33
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 12:32:09
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'gray_data_r' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1409)
+[EFX-0010 VERI-ERROR] 'gray_vsync_r' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1410)
+[EFX-0010 VERI-ERROR] 'gray_href_r' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1411)
+[EFX-0010 VERI-ERROR] 'gray_data_r' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1414)
+[EFX-0010 VERI-ERROR] 'gray_vsync_r' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1415)
+[EFX-0010 VERI-ERROR] 'gray_href_r' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1416)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1708)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 12:32:24
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] 'gray_data_r' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1409)
+[EFX-0010 VERI-ERROR] 'gray_vsync_r' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1410)
+[EFX-0010 VERI-ERROR] 'gray_href_r' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1411)
+[EFX-0010 VERI-ERROR] 'gray_data_r' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1414)
+[EFX-0010 VERI-ERROR] 'gray_vsync_r' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1415)
+[EFX-0010 VERI-ERROR] 'gray_href_r' is not declared (VERI-1128) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1416)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1708)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 12:32:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 12:35:55
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 12:40:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 12:43:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 12:53:27
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 13:07:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 13:11:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 13:26:13
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 14:06:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 14:12:02
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 14:12:34
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 14:29:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 14:30:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 14:43:50
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 14:46:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 17:23:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 17:33:11
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 17:38:56
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 17:46:16
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 18:06:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 18:09:52
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 18:30:20
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 18:35:18
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '5' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1631)
+[EFX-0010 VERI-ERROR] unexpected non-printable character with the hex value '0xe8' (VERI-2607) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1631)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1905)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 18:36:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 03, 2025 19:27:21
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 13:31:38
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 16:19:26
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] synthesis of 'real' values is not supported (VERI-1139) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp_new\ISP_Gamma.v:88)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 16:24:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 16:25:43
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 16:26:46
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 16:28:36
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 16:30:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 16:30:59
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 16:34:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 16:35:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 16:38:19
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 16:47:18
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 17:05:57
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'status_reg[7]' is constantly driven from multiple places (VDB-1000) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp_new\UART_ISP_Ctrl.v:191)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp_new\UART_ISP_Ctrl.v:247)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 17:07:41
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] net 'status_reg_1[7]' is constantly driven from multiple places (VDB-1000) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp_new\UART_ISP_Ctrl.v:191)
+[EFX-0010 VERI-ERROR] found another driver here (VDB-1001) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\isp_new\UART_ISP_Ctrl.v:247)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 17:09:17
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 17:21:00
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 17:28:54
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 19:23:25
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 19:36:31
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 19:56:01
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 20:03:06
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 20:13:49
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 20:24:24
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 20:36:47
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 24, 2025 20:42:01
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 25, 2025 11:13:03
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 25, 2025 11:29:10
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 25, 2025 15:54:20
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] syntax error near '===' (VERI-1137) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1583)
+[EFX-0010 VERI-ERROR] module 'example_top' is ignored due to previous errors (VERI-1072) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:2144)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 25, 2025 15:54:49
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] overwriting previous definition of module 'Matrix_Generate_3X3_8Bit' (VERI-1206) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\src\mean_filter\Matrix_Generate_3X3_8Bit.v:232)
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 25, 2025 15:55:49
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'RGB_Mean_Filter_Simple' (VERI-1063) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1609)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 25, 2025 15:56:14
+///////////////////////////////////
+
+[EFX-0010 VERI-ERROR] instantiating unknown module 'RGB_Mean_Filter_Simple' (VERI-1063) (F:\Efinity2025\project\Ti60_A2020_HDMI_Display_30FPS_TEST\Ti60F225\example_top.v:1609)
+[EFX-0021 ERROR] Elaboration of module 'example_top' failed. Please check previous error messages.
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 25, 2025 15:56:53
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 25, 2025 16:34:40
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 25, 2025 16:56:39
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 27, 2025 11:45:29
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 27, 2025 12:21:26
+///////////////////////////////////
+
+
+///////////////////////////////////
+// Efinity Synthesis Started 
+// Nov 27, 2025 12:51:08
+///////////////////////////////////
+

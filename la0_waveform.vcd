@@ -1,0 +1,30 @@
+$date today $end
+$timescale 1 ns $end
+$scope module top $end
+$var wire 1 0 w_csi_rx_vsync0 $end
+$var wire 1 1 w_csi_rx_hsync0 $end
+$var wire 1 2 w_csi_rx_dvalid $end
+$var wire 11 3 cnt_pixel $end
+$var wire 11 4 cnt_row $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+x0
+x1
+x2
+bx 3
+bx 4
+$end
+#0 $dumpon
+00
+01
+02
+b00000000000 3
+b00000000000 4
+#2047
+00
+01
+02
+b00000000000 3
+b00000000000 4
